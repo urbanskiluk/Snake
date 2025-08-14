@@ -1,0 +1,22 @@
+# ninja log v6
+39	1146	7768737909377704	CMakeFiles/Snake.dir/Apple.cpp.obj	8d4d3abe1f3383f1
+1746	2496	7768737926447698	CMakeFiles/Snake.dir/Food.cpp.obj	cc390367a553e835
+30	1693	7768737909297705	CMakeFiles/Snake.dir/Movement.cpp.obj	7a6da6106743980d
+3933	4900	7768737948317692	CMakeFiles/Snake.dir/Enemy.cpp.obj	2040eb4bb2d98b47
+24	1746	7768737909217698	CMakeFiles/Snake.dir/main.cpp.obj	84945746fb1ffb6d
+1147	2460	7768737920447690	CMakeFiles/Snake.dir/GameOver.cpp.obj	fa747d7ed47d7aff
+1693	2993	7768737925907707	CMakeFiles/Snake.dir/Spider.cpp.obj	866ed59c93a8e771
+2496	3347	7768737933947702	CMakeFiles/Snake.dir/Orange.cpp.obj	ee0fc0abbfcf94d0
+2460	3445	7768737933587705	CMakeFiles/Snake.dir/Banana.cpp.obj	8e9ebb2858463b1b
+2993	3933	7768737938917716	CMakeFiles/Snake.dir/Obstacles.cpp.obj	bd19c6580334b61b
+3348	4551	7768737942457713	CMakeFiles/Snake.dir/LevelParameters.cpp.obj	dc94536b61c07205
+3445	5382	7768737943437696	CMakeFiles/Snake.dir/LevelUpdater.cpp.obj	34c0d498d21da806
+5382	5715	7768737962807692	Snake.exe	77c24ddc7a44b2d9
+7	511	7768742584449036	build.ninja	2c278ae2b1ab95ec
+70	2485	7768818484300586	CMakeFiles/Snake.dir/GameOver.cpp.obj	fa747d7ed47d7aff
+25	3631	7768818483850591	CMakeFiles/Snake.dir/Movement.cpp.obj	7a6da6106743980d
+18	3643	7768818483780536	CMakeFiles/Snake.dir/main.cpp.obj	84945746fb1ffb6d
+2487	4736	7768818508470610	CMakeFiles/Snake.dir/Spider.cpp.obj	866ed59c93a8e771
+3631	4742	7768818519913219	CMakeFiles/Snake.dir/Food.cpp.obj	cc390367a553e835
+3643	5466	7768818520033205	CMakeFiles/Snake.dir/LevelUpdater.cpp.obj	34c0d498d21da806
+5466	6216	7768818538253220	Snake.exe	77c24ddc7a44b2d9
